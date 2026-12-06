@@ -1,8 +1,13 @@
 # LS / LT mount plates
 
 STEP solid models for rectangular engine-side motor mount fabrication plates.
-Both models are **3/8 inch thick**, have **1/4 inch outside corner radii**, and
+The two individual models are **3/8 inch thick**, have **1/4 inch outside corner radii**, and
 use four **7/16 inch plain through holes** in a centered rectangular pattern.
+
+A separate **[photo-based universal LS/LT concept](UNIVERSAL_PLATE.md)** adds an
+eight-hole plate and removable LT spacer rings. Its relative hole locations,
+spacer thickness and same-engine-position reference are **unverified**. See
+that document for the source photos, calculations, limitations and CAD files.
 
 ## Files and dimensions
 

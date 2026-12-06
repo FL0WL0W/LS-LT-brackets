@@ -1,0 +1,57 @@
+{
+  "source": "https://cdn11.bigcommerce.com/s-jm1erforss/images/stencil/2000x2000/products/194723/352448/umi-performance-ls-to-lt-engine-swap-mount-brackets-umi-90081__49205.1742073873.jpg?c=1",
+  "image_pixels": [
+    1280,
+    853
+  ],
+  "calibration": "LS 4.4375 x 3.0625 inch rectangular hole pattern",
+  "results": {
+    "LT_horizontal_pitch_in": {
+      "estimate": 4.8135,
+      "two_pixel_perturbation_95_percent_range": [
+        4.6754,
+        4.9625
+      ]
+    },
+    "LT_vertical_pitch_in": {
+      "estimate": 3.6543,
+      "two_pixel_perturbation_95_percent_range": [
+        3.512,
+        3.8054
+      ]
+    },
+    "LS_upper_origin_right_of_LT_in": {
+      "estimate": 0.7699,
+      "two_pixel_perturbation_95_percent_range": [
+        0.6151,
+        0.9424
+      ]
+    },
+    "LS_upper_origin_below_LT_in": {
+      "estimate": 1.0505,
+      "two_pixel_perturbation_95_percent_range": [
+        0.8963,
+        1.2245
+      ]
+    }
+  },
+  "limits": [
+    "2 pixel perturbations illustrate sensitivity, not a physical tolerance.",
+    "Lens distortion, exact center picking and nonplanarity are unmodeled.",
+    "Photo cannot resolve 3.609 versus 3.625 inches.",
+    "Adapter thickness is NOT calculated by this planar analysis."
+  ],
+  "rough_thickness_exercise": {
+    "source": "https://cdn11.bigcommerce.com/s-yiwxi/images/stencil/1280x1280/products/15345/86580/90081-4__76853.1709583337.jpg?c=2",
+    "method": "Approximate orthographic reconstruction from three LT bolt centers and exposed side edge",
+    "edge_width_pixels_assumed": 18,
+    "normal_scale_pixels_per_inch": 86.29,
+    "thickness_estimate_in": 0.209,
+    "range_if_edge_width_is_14_to_24_pixels_in": [
+      0.162,
+      0.278
+    ],
+    "selected_working_nominal_in": 0.25,
+    "limitations": "Perspective, bolt-center picks, edge pairing and pose are uncertain. This does NOT establish actual thickness."
+  }
+}
